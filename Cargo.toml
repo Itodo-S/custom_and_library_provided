@@ -1,0 +1,6 @@
+[package]
+name = "custom_and_library_provided"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
